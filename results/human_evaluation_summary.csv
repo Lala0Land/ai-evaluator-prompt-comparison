@@ -1,0 +1,5 @@
+criterion,Prompt A,Prompt B
+Factual correctness,2.0,2.0
+Clarity,1.67,2.0
+Instruction following,2.0,1.75
+Educational usefulness,1.92,1.83

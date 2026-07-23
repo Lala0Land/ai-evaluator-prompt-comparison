@@ -1,0 +1,14 @@
+id,preferred_version,a_factual,b_factual,a_clarity,b_clarity,a_instruction,b_instruction,a_usefulness,b_usefulness,error_category,notes,prompt_a_average_score,prompt_b_average_score
+biology_01,B,2,2,1,2,2,2,2,2,,"Response A is accurate and educational, but excessive detail makes it harder to follow.",1.75,2.0
+biology_02,Tie,2,2,2,2,2,2,2,2,,,2.0,2.0
+biology_03,B,2,2,1,2,2,2,2,2,,"Response A is accurate and educational, but excessive detail makes it harder to follow.",1.75,2.0
+mathematics_01,A,2,2,2,2,2,1,2,1,length_violation,"Response B is too long: the target length is 90–140 words, but Response B has 152 words.",2.0,1.5
+mathematics_02,B,2,2,2,2,2,2,2,2,,,2.0,2.0
+mathematics_03,A,2,2,2,2,2,2,2,1,,,2.0,1.75
+physics_01,B,2,2,2,2,2,1,1,2,length_violation,"Response B is too long: the target length is 90–140 words, but Response B has 150 words.",1.75,1.75
+physics_02,B,2,2,1,2,2,2,2,2,,"Response A is accurate and educational, but excessive detail makes it harder to follow.",1.75,2.0
+physics_03,B,2,2,1,2,2,2,2,2,,"Response A is accurate and educational, but excessive detail makes it harder to follow.",1.75,2.0
+history_01,Tie,2,2,2,2,2,2,2,2,,"Both responses are accurate and useful. Response A provides more historical detail, while Response B is more concise and follows a clearer structure.",2.0,2.0
+history_02,Tie,2,2,2,2,2,1,2,2,length_violation,"Response B is too long: the target length is 90–140 words, but Response B has 142 words.
+",2.0,1.75
+history_03,Tie,2,2,2,2,2,2,2,2,,,2.0,2.0
